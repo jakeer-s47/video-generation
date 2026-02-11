@@ -1,0 +1,15 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Envelope body -->
+  <rect x="5" y="18" width="90" height="64" rx="8" fill="#fff" stroke="#dadce0" stroke-width="2"/>
+  <!-- Red left edge -->
+  <rect x="5" y="18" width="10" height="64" rx="4" fill="#ea4335"/>
+  <!-- Red right edge -->
+  <rect x="85" y="18" width="10" height="64" rx="4" fill="#ea4335"/>
+  <!-- M envelope flap -->
+  <path d="M5 22 L50 58 L95 22" fill="none" stroke="#ea4335" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Blue accent -->
+  <path d="M15 30 L50 58 L85 30" fill="none" stroke="#4285f4" stroke-width="4"/>
+  <!-- Bottom corners -->
+  <path d="M5 82 L30 60" stroke="#fbbc05" stroke-width="6" stroke-linecap="round"/>
+  <path d="M95 82 L70 60" stroke="#34a853" stroke-width="6" stroke-linecap="round"/>
+</svg>

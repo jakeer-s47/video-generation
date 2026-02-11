@@ -1,0 +1,12 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Calendar body -->
+  <rect x="8" y="18" width="84" height="74" rx="10" fill="#fff" stroke="#4285f4" stroke-width="5"/>
+  <!-- Top bar -->
+  <rect x="8" y="18" width="84" height="24" rx="10" fill="#4285f4"/>
+  <rect x="8" y="32" width="84" height="10" fill="#4285f4"/>
+  <!-- Calendar rings -->
+  <rect x="26" y="6" width="10" height="22" rx="5" fill="#ea4335"/>
+  <rect x="64" y="6" width="10" height="22" rx="5" fill="#ea4335"/>
+  <!-- Date -->
+  <text x="50" y="78" text-anchor="middle" font-family="Arial Black, sans-serif" font-weight="900" font-size="42" fill="#4285f4">31</text>
+</svg>

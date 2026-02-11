@@ -1,0 +1,14 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Document shape -->
+  <path d="M18 8 L65 8 L82 25 L82 92 L18 92 Z" fill="#0f9d58"/>
+  <!-- Folded corner -->
+  <path d="M65 8 L65 25 L82 25 Z" fill="#6dc298"/>
+  <!-- White grid area -->
+  <rect x="26" y="35" width="48" height="48" fill="#fff" rx="2"/>
+  <!-- Grid lines horizontal -->
+  <line x1="26" y1="51" x2="74" y2="51" stroke="#0f9d58" stroke-width="3"/>
+  <line x1="26" y1="67" x2="74" y2="67" stroke="#0f9d58" stroke-width="3"/>
+  <!-- Grid lines vertical -->
+  <line x1="42" y1="35" x2="42" y2="83" stroke="#0f9d58" stroke-width="3"/>
+  <line x1="58" y1="35" x2="58" y2="83" stroke="#0f9d58" stroke-width="3"/>
+</svg>

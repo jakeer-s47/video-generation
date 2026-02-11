@@ -1,0 +1,32 @@
+ZINGARO AI - VOICEOVER SCRIPT (60 seconds)
+============================================
+
+[0-6s] OPENING
+"Zingaro AI. Voice agents that never sleep."
+
+[6-10s] WORKFLOW 1 - Inbound
+"Inbound calls? AI answers, qualifies, and books meetings instantly."
+
+[10-14s] WORKFLOW 2 - Outbound
+"Outbound sales? AI dials, pitches, and closes. Thousands of calls daily."
+
+[14-18s] WORKFLOW 3 - Lead Qualification
+"Lead qualification on autopilot. Only talk to hot prospects."
+
+[18-22s] WORKFLOW 4 - Support
+"24/7 customer support. Always on. Always accurate."
+
+[22-31s] INTEGRATIONS
+"Connects with your tools. Calendar, CRM, WhatsApp, Zoho. Over 100 integrations."
+
+[31-39s] METRICS
+"Under 300 milliseconds response. 30 plus languages. Live in 24 hours. 99.9% uptime."
+
+[39-50s] INDUSTRIES
+"Healthcare. Real estate. Banking. E-commerce. Insurance. Any industry. Your voice. Our AI."
+
+[50-60s] CTA
+"AI voice agents that close deals. Go live tomorrow. Zingaro.ai"
+
+============================================
+Total: ~95 words | Speaking time: ~55 seconds | Pace: Natural 1x

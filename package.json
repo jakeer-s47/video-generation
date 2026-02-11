@@ -1,0 +1,35 @@
+{
+  "name": "zingaro-intro-video",
+  "version": "1.0.0",
+  "description": "Zingaro AI Introduction Video",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx remotion studio",
+    "build": "npx remotion render ZingaroIntro out/zingaro-intro.mp4",
+    "preview": "npx remotion preview"
+  },
+  "keywords": [
+    "remotion",
+    "video",
+    "zingaro",
+    "ai"
+  ],
+  "author": "Zingaro AI",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@remotion/cli": "^4.0.421",
+    "@remotion/player": "^4.0.421",
+    "@types/react": "^19.2.13",
+    "@types/react-dom": "^19.2.3",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-icons": "^5.5.0",
+    "remotion": "^4.0.421",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@remotion/bundler": "^4.0.421",
+    "@remotion/renderer": "^4.0.421"
+  }
+}
